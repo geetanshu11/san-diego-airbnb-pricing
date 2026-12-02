@@ -1,6 +1,6 @@
 # San Diego Airbnb Pricing
 
-A data pipeline and nightly price estimator for San Diego Airbnb listings. The project uses Python and SQL to clean listings and reviews, store the results in DuckDB and Parquet, compare prediction models and display the results in Streamlit. It builds on a Group 10 academic project; the earlier notebook is in `notebooks/legacy/` (with minor comment and wording edits).
+A data pipeline and nightly price estimator for San Diego Airbnb listings. The project uses Python and SQL to clean listings and reviews, store the results in DuckDB and Parquet, compare prediction models and display the results in Streamlit. This personal project builds on a Group 10 project completed for the Applications of AI course in the MSBA program at UMass Amherst. The earlier notebook is in `notebooks/legacy/` (with minor comment and wording edits).
 
 Inside Airbnb → Python → DuckDB / Parquet → scikit-learn → Streamlit
 
