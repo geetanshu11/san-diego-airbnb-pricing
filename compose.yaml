@@ -1,0 +1,13 @@
+name: airbnb-pricing
+services:
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:8503:8501"
+    volumes:
+      - ./data:/app/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://localhost:8501/_stcore/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 10

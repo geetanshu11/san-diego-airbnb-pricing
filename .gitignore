@@ -1,0 +1,15 @@
+data/*
+!data/.gitkeep
+.venv/
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.duckdb*
+*.joblib
+*.parquet
+*.csv.gz
+*.log
+.DS_Store
+.ipynb_checkpoints/
