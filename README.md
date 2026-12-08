@@ -10,6 +10,16 @@ A data pipeline and nightly price estimator for Airbnb listings in San Diego. Th
 - Compares regression models and estimates nightly asking prices.
 - Displays analysis and predictions in Streamlit.
 
+## Results
+
+- Median nightly asking price: $211 overall, $236 for entire homes and $84 for private rooms.
+- Median prices in La Jolla and Mission Bay were $423 and $409.
+- Linear regression achieved a mean absolute error of $78.44 on 1,308 held-out listings.
+
+![Neighborhood prices and model results](docs/images/results.png)
+
+![Price estimator](docs/images/price-estimator.png)
+
 ## Tech stack
 
 Python, SQL, DuckDB, Parquet, scikit-learn, Streamlit and Docker.
@@ -32,6 +42,6 @@ Stop with `docker compose down`.
 
 [Inside Airbnb San Diego](https://insideairbnb.com/get-the-data/), June 21, 2025 snapshot: 12,959 listings and 852,436 reviews. Source data and test fixtures are derived from Inside Airbnb under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with cleaning and aggregation applied.
 
-The selected linear regression model recorded a held-out MAE of $78.44. It estimates asking prices for supported entire homes and private rooms within the historical snapshot, not future prices, occupancy or revenue. Limited calendar coverage does not support daily price forecasts.
+The model estimates asking prices for supported entire homes and private rooms within the historical snapshot, not future prices, occupancy or revenue. Limited calendar coverage does not support daily price forecasts.
 
 The original course notebook is in `notebooks/legacy/`.
